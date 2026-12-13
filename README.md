@@ -1,20 +1,16 @@
 <!-- =========================================================
-     AGNI_OS // PLAYER PROFILE
+     AGNI_OS // PLAYER PROFILE  (v2.0 - ARCADE EDITION)
      Md. Tawhidul Hoque | Game Developer
+     Needs: assets/banner.svg, assets/divider.svg, assets/skills.svg
      ========================================================= -->
-
-
-<!-- ==================== BOOT SCREEN ==================== -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=58A6FF&height=3" />
-
-<br>
+<img width="100%" src="./assets/banner.svg" alt="Pixel art banner: a hooded developer running from a ghost" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=24&duration=2600&pause=1500&color=58A6FF&background=0D1117&center=true&vCenter=true&width=760&height=110&lines=MD.+TAWHIDUL+HOQUE;GAME+DEVELOPER" alt="Md. Tawhidul Hoque" />
 
-<img src="https://readme-typing-svg.demolab.com?font=VT323&size=22&duration=2200&pause=300&color=3FB950&background=0D1117&center=false&vCenter=true&width=760&height=290&repeat=false&multiline=true&lines=%3E+BOOTING+AGNI_OS+v1.0+...+OK;%3E+LOADING+SYSTEMS_ENGINEERING+...+OK;%3E+LOADING+GAMEPLAY_DESIGN+...+OK;%3E+LOADING+LEVEL_DESIGN+...+OK;%3E+LOADING+ENEMY_AI+...+OK;%3E+LOADING+TECH_ART+(SHADERS%2FVFX%2FPARTICLES)+...+OK;%3E+LOADING+AUDIO_DESIGN+...+OK;%3E+LOADING+SUBSTANCE_DESIGN+...+OK;%3E+NEW+QUESTS+...+IN+PROGRESS+%E2%96%88" alt="AGNI_OS boot sequence" />
+<img src="https://readme-typing-svg.demolab.com?font=VT323&size=22&duration=2200&pause=300&color=3FB950&background=0D1117&center=false&vCenter=true&width=760&height=320&repeat=false&multiline=true&lines=%3E+BOOTING+AGNI_OS+v2.0+...+OK;%3E+LOADING+SYSTEMS_ENGINEERING+...+OK;%3E+LOADING+GAMEPLAY_DESIGN+...+OK;%3E+LOADING+LEVEL_DESIGN+...+OK;%3E+LOADING+ENEMY_AI+...+OK;%3E+LOADING+TECH_ART+(SHADERS%2FVFX%2FPARTICLES)+...+OK;%3E+LOADING+AUDIO_DESIGN+...+OK;%3E+LOADING+SUBSTANCE_DESIGN+...+OK;%3E+LOADING+HORROR_ATMOSPHERE+...+OK;%3E+NEW+QUESTS+...+IN+PROGRESS+%E2%96%88" alt="AGNI_OS boot sequence" />
 
 <br>
 
@@ -22,42 +18,28 @@
 
 <br>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=30363D&height=1" />
-
-<br><br>
-
 <a href="https://agnistudios.com" target="_blank">
 <img src="https://img.shields.io/badge/STUDIO%20AGNI-58A6FF?style=for-the-badge&logo=googlechrome&logoColor=0D1117" />
 </a>
-
 <a href="https://ballsy-brit.itch.io/ouroboros-game" target="_blank">
 <img src="https://img.shields.io/badge/PLAY%20OUROBOROS-58A6FF?style=for-the-badge&logo=itchdotio&logoColor=0D1117" />
 </a>
-
 <a href="https://github.com/Ballsy-Brit/Public-Version-Project-Ouroboros" target="_blank">
 <img src="https://img.shields.io/badge/PROJECT%20REPOSITORY-58A6FF?style=for-the-badge&logo=github&logoColor=0D1117" />
 </a>
 
 <br><br>
 
-<img src="https://readme-typing-svg.demolab.com?font=VT323&size=18&duration=1800&pause=200&color=58A6FF&background=0D1117&center=true&vCenter=true&width=250&height=34&repeat=false&lines=SYSTEMS+ENGINEERING" />
-<img src="https://readme-typing-svg.demolab.com?font=VT323&size=18&duration=1800&pause=200&color=58A6FF&background=0D1117&center=true&vCenter=true&width=220&height=34&repeat=false&lines=GAMEPLAY+DESIGN" />
-<img src="https://readme-typing-svg.demolab.com?font=VT323&size=18&duration=1800&pause=200&color=58A6FF&background=0D1117&center=true&vCenter=true&width=180&height=34&repeat=false&lines=LEVEL+DESIGN" />
-
-<br>
-
-<img src="https://readme-typing-svg.demolab.com?font=VT323&size=18&duration=1800&pause=200&color=58A6FF&background=0D1117&center=true&vCenter=true&width=130&height=34&repeat=false&lines=GAME+AI" />
-<img src="https://readme-typing-svg.demolab.com?font=VT323&size=18&duration=1800&pause=200&color=58A6FF&background=0D1117&center=true&vCenter=true&width=300&height=34&repeat=false&lines=TECH+ART+(SHADERS%2FVFX)" />
-<img src="https://readme-typing-svg.demolab.com?font=VT323&size=18&duration=1800&pause=200&color=58A6FF&background=0D1117&center=true&vCenter=true&width=130&height=34&repeat=false&lines=AUDIO" />
-<img src="https://readme-typing-svg.demolab.com?font=VT323&size=18&duration=1800&pause=200&color=58A6FF&background=0D1117&center=true&vCenter=true&width=250&height=34&repeat=false&lines=SUBSTANCE+TEXTURING" />
+<img src="https://img.shields.io/badge/STATUS-ONLINE-3FB950?style=flat-square&labelColor=161B22" />
+<img src="https://img.shields.io/badge/CLASS-GAME%20DEVELOPER-58A6FF?style=flat-square&labelColor=161B22" />
+<img src="https://img.shields.io/badge/PLAYERS-1-F2CC60?style=flat-square&labelColor=161B22" />
+<img src="https://img.shields.io/badge/DIFFICULTY-NIGHTMARE-F85149?style=flat-square&labelColor=161B22" />
 
 <br><br>
 
-<img src="https://img.shields.io/badge/STATUS-ONLINE-3FB950?style=flat-square&labelColor=161B22" />
-<img src="https://img.shields.io/badge/CLASS-GAME%20DEVELOPER-58A6FF?style=flat-square&labelColor=161B22" />
+<img width="100%" src="./assets/divider.svg" alt="" />
 
 </div>
-
 
 <br>
 
@@ -65,7 +47,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=VT323&size=30&duration=1500&pause=100&color=58A6FF&background=0D1117&center=true&vCenter=true&width=760&height=48&repeat=false&lines=%5B+01+%5D+PLAYER_PROFILE+%E2%96%88" alt="Player Profile" />
+<img src="https://readme-typing-svg.demolab.com?font=VT323&size=30&duration=1500&pause=100&color=58A6FF&background=0D1117&center=true&vCenter=true&width=760&height=48&repeat=false&lines=%5B+01+%5D+PLAYER_SELECT+%E2%96%88" alt="Player Select" />
 
 </div>
 
@@ -80,14 +62,13 @@
 │ GUILD  : Agni Game Studio                │
 │ ROLE   : Professional (Since Oct 2025)   │
 │                                          │
+│ HP  [████████████████░░░░] coffee        │
+│ MP  [██████████████████░░] creativity    │
+│ XP  [███████████░░░░░░░░░] next: Ouroboros│
+│                                          │
 │ SPECS  : Systems · AI · Level Design     │
 │          Tech Art · VFX · Audio          │
 │          Substance                       │
-│                                          │
-│ QUESTS : Rusty Rampage (Released)        │
-│          Project Ouroboros (WIP)         │
-│          Top-down Action Game (WIP)      │
-│          Projekt Upior (WIP)             │
 │                                          │
 │ GENRE  : Horror · Action · Survival      │
 │ STATUS : Active                          │
@@ -147,8 +128,6 @@ C:\AGNI&gt; specializations
 </tr>
 </table>
 
-<br>
-
 <div align="center">
 
 <a href="mailto:tawhidwasee2023@gmail.com">
@@ -157,18 +136,103 @@ C:\AGNI&gt; specializations
 
 <br><br>
 
-<img src="https://img.shields.io/badge/BUILDING-INTERACTIVE%20WORLDS-161B22?style=flat-square" />
+<img width="100%" src="./assets/divider.svg" alt="" />
 
 </div>
 
-
 <br>
 
-<!-- ==================== 02 SHOWCASE ==================== -->
+<!-- ==================== 02 SKILL TREE ==================== -->
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=VT323&size=30&duration=1500&pause=100&color=58A6FF&background=0D1117&center=true&vCenter=true&width=760&height=48&repeat=false&lines=%5B+02+%5D+SHOWCASE_REEL+%E2%96%88" alt="Showcase Reel" />
+<img src="https://readme-typing-svg.demolab.com?font=VT323&size=30&duration=1500&pause=100&color=58A6FF&background=0D1117&center=true&vCenter=true&width=760&height=48&repeat=false&lines=%5B+02+%5D+SKILL_TREE+%E2%96%88" alt="Skill Tree" />
+
+<br>
+
+<sub>SPEND YOUR SKILL POINTS WISELY</sub>
+
+<br><br>
+
+<img width="100%" src="./assets/skills.svg" alt="Animated skill tree with level bars" />
+
+<br><br>
+
+<img width="100%" src="./assets/divider.svg" alt="" />
+
+</div>
+
+<br>
+
+<!-- ==================== 03 QUEST LOG ==================== -->
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=VT323&size=30&duration=1500&pause=100&color=58A6FF&background=0D1117&center=true&vCenter=true&width=760&height=48&repeat=false&lines=%5B+03+%5D+QUEST_LOG+%E2%96%88" alt="Quest Log" />
+
+<br>
+
+<sub>ACTIVE QUESTS · COMPLETED QUESTS · ACHIEVEMENTS</sub>
+
+<br><br>
+
+<table>
+<tr>
+<th align="left">QUEST</th>
+<th align="left">TYPE</th>
+<th align="left">STATUS</th>
+</tr>
+<tr>
+<td><a href="https://ballsy-brit.itch.io/ouroboros-game"><b>Project Ouroboros</b></a><br><sub>Psychological horror. Modular systems, reactive AI.</sub></td>
+<td><img src="https://img.shields.io/badge/MAIN_QUEST-58A6FF?style=flat-square&labelColor=161B22" /></td>
+<td><img src="https://img.shields.io/badge/IN_PROGRESS-F2CC60?style=flat-square&labelColor=161B22" /></td>
+</tr>
+<tr>
+<td><b>Projekt Upior</b></td>
+<td><img src="https://img.shields.io/badge/SIDE_QUEST-8B949E?style=flat-square&labelColor=161B22" /></td>
+<td><img src="https://img.shields.io/badge/IN_PROGRESS-F2CC60?style=flat-square&labelColor=161B22" /></td>
+</tr>
+<tr>
+<td><b>Top-down Action Game</b></td>
+<td><img src="https://img.shields.io/badge/SIDE_QUEST-8B949E?style=flat-square&labelColor=161B22" /></td>
+<td><img src="https://img.shields.io/badge/IN_PROGRESS-F2CC60?style=flat-square&labelColor=161B22" /></td>
+</tr>
+<tr>
+<td><b>Rusty Rampage</b></td>
+<td><img src="https://img.shields.io/badge/SIDE_QUEST-8B949E?style=flat-square&labelColor=161B22" /></td>
+<td><img src="https://img.shields.io/badge/CLEARED-3FB950?style=flat-square&labelColor=161B22" /></td>
+</tr>
+</table>
+
+<br>
+
+<b>ACHIEVEMENTS</b>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/UNLOCKED-FIRST_RELEASE-F2CC60?style=for-the-badge&labelColor=161B22" />
+<img src="https://img.shields.io/badge/UNLOCKED-WENT_PRO_OCT_2025-F2CC60?style=for-the-badge&labelColor=161B22" />
+<img src="https://img.shields.io/badge/UNLOCKED-MULTICLASS_DEV-F2CC60?style=for-the-badge&labelColor=161B22" />
+
+<br>
+
+<img src="https://img.shields.io/badge/LOCKED-SHIP_OUROBOROS-30363D?style=for-the-badge&labelColor=161B22" />
+<img src="https://img.shields.io/badge/LOCKED-SLEEP_8_HOURS-30363D?style=for-the-badge&labelColor=161B22" />
+<img src="https://img.shields.io/badge/LOCKED-ZERO_BUGS-30363D?style=for-the-badge&labelColor=161B22" />
+
+<br><br>
+
+<img width="100%" src="./assets/divider.svg" alt="" />
+
+</div>
+
+<br>
+
+<!-- ==================== 04 SHOWCASE ==================== -->
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=VT323&size=30&duration=1500&pause=100&color=58A6FF&background=0D1117&center=true&vCenter=true&width=760&height=48&repeat=false&lines=%5B+04+%5D+SHOWCASE_REEL+%E2%96%88" alt="Showcase Reel" />
 
 <br>
 
@@ -190,7 +254,7 @@ C:\AGNI&gt; specializations
 <img src="https://img.youtube.com/vi/CNe7auWREJg/hqdefault.jpg" width="220" alt="Enemy AI showcase" />
 </a>
 <br><br>
-<img src="https://img.shields.io/badge/ENEMY_AI-30363D?style=flat-square" />
+<img src="https://img.shields.io/badge/LVL_1-ENEMY_AI-30363D?style=flat-square&labelColor=58A6FF" />
 </td>
 
 <td align="center" width="33%">
@@ -198,7 +262,7 @@ C:\AGNI&gt; specializations
 <img src="https://img.youtube.com/vi/TKDc0czBzjk/hqdefault.jpg" width="220" alt="Room Variant Controller showcase" />
 </a>
 <br><br>
-<img src="https://img.shields.io/badge/ROOM_VARIANT_CONTROLLER-30363D?style=flat-square" />
+<img src="https://img.shields.io/badge/LVL_2-ROOM_VARIANT_CONTROLLER-30363D?style=flat-square&labelColor=58A6FF" />
 </td>
 
 <td align="center" width="33%">
@@ -206,7 +270,7 @@ C:\AGNI&gt; specializations
 <img src="https://img.youtube.com/vi/IK6MtoZt9go/hqdefault.jpg" width="220" alt="Look Trigger System showcase" />
 </a>
 <br><br>
-<img src="https://img.shields.io/badge/LOOK_TRIGGER_SYSTEM-30363D?style=flat-square" />
+<img src="https://img.shields.io/badge/LVL_3-LOOK_TRIGGER_SYSTEM-30363D?style=flat-square&labelColor=58A6FF" />
 </td>
 
 </tr>
@@ -218,7 +282,7 @@ C:\AGNI&gt; specializations
 <img src="https://img.youtube.com/vi/1xmeOEdt6fU/hqdefault.jpg" width="220" alt="Reactive Water Shader showcase" />
 </a>
 <br><br>
-<img src="https://img.shields.io/badge/REACTIVE_WATER_SHADER-30363D?style=flat-square" />
+<img src="https://img.shields.io/badge/LVL_4-REACTIVE_WATER_SHADER-30363D?style=flat-square&labelColor=58A6FF" />
 </td>
 
 <td align="center" width="33%">
@@ -226,7 +290,7 @@ C:\AGNI&gt; specializations
 <img src="https://img.youtube.com/vi/8mMF5NCAXiw/hqdefault.jpg" width="220" alt="Vertex Paint and Water Shader showcase" />
 </a>
 <br><br>
-<img src="https://img.shields.io/badge/VERTEX_PAINT_&_WATER-30363D?style=flat-square" />
+<img src="https://img.shields.io/badge/LVL_5-VERTEX_PAINT_%26_WATER-30363D?style=flat-square&labelColor=58A6FF" />
 </td>
 
 <td align="center" width="33%">
@@ -234,7 +298,7 @@ C:\AGNI&gt; specializations
 <img src="https://img.youtube.com/vi/toMOigFwf_4/hqdefault.jpg" width="220" alt="Menu UI and Modular Map System showcase" />
 </a>
 <br><br>
-<img src="https://img.shields.io/badge/MENU_UI_&_MODULAR_MAP-30363D?style=flat-square" />
+<img src="https://img.shields.io/badge/LVL_6-MENU_UI_%26_MODULAR_MAP-30363D?style=flat-square&labelColor=58A6FF" />
 </td>
 
 </tr>
@@ -243,7 +307,7 @@ C:\AGNI&gt; specializations
 <br>
 
 <details>
-<summary><b>[ + ] LOAD MORE DEVLOGS &amp; PROTOTYPES</b></summary>
+<summary><b>[ + ] LOAD MORE LEVELS (DEVLOGS &amp; PROTOTYPES)</b></summary>
 
 <br>
 
@@ -255,16 +319,19 @@ Explore the complete archive:
 
 </details>
 
-</div>
+<br>
 
+<img width="100%" src="./assets/divider.svg" alt="" />
+
+</div>
 
 <br>
 
-<!-- ==================== 03 INVENTORY ==================== -->
+<!-- ==================== 05 INVENTORY ==================== -->
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=VT323&size=30&duration=1500&pause=100&color=58A6FF&background=0D1117&center=true&vCenter=true&width=760&height=48&repeat=false&lines=%5B+03+%5D+INVENTORY_%2F_TECH_STACK+%E2%96%88" alt="Tech Stack" />
+<img src="https://readme-typing-svg.demolab.com?font=VT323&size=30&duration=1500&pause=100&color=58A6FF&background=0D1117&center=true&vCenter=true&width=760&height=48&repeat=false&lines=%5B+05+%5D+INVENTORY_%2F_TECH_STACK+%E2%96%88" alt="Tech Stack" />
 
 <br>
 
@@ -281,7 +348,7 @@ Explore the complete archive:
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=VT323&size=22&duration=1500&pause=100&color=58A6FF&center=true&vCenter=true&width=260&height=34&repeat=false&lines=GAME_DEV_%26_TECH_ART" alt="Game Development and Tech Art" />
+<img src="https://readme-typing-svg.demolab.com?font=VT323&size=22&duration=1500&pause=100&color=F2CC60&center=true&vCenter=true&width=260&height=34&repeat=false&lines=%5BWEAPONS%5D+GAME_DEV" alt="Game Development and Tech Art" />
 
 <br>
 
@@ -307,7 +374,7 @@ Explore the complete archive:
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=VT323&size=22&duration=1500&pause=100&color=58A6FF&center=true&vCenter=true&width=260&height=34&repeat=false&lines=WEB_%26_BACKEND" alt="Web Development" />
+<img src="https://readme-typing-svg.demolab.com?font=VT323&size=22&duration=1500&pause=100&color=3FB950&center=true&vCenter=true&width=260&height=34&repeat=false&lines=%5BSPELLS%5D+WEB_%26_BACKEND" alt="Web Development" />
 
 <br>
 
@@ -332,7 +399,7 @@ Explore the complete archive:
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=VT323&size=22&duration=1500&pause=100&color=58A6FF&center=true&vCenter=true&width=260&height=34&repeat=false&lines=DATA_%26_TOOLS" alt="Data and Tools" />
+<img src="https://readme-typing-svg.demolab.com?font=VT323&size=22&duration=1500&pause=100&color=F85149&center=true&vCenter=true&width=260&height=34&repeat=false&lines=%5BRELICS%5D+DATA_%26_TOOLS" alt="Data and Tools" />
 
 <br>
 
@@ -353,22 +420,27 @@ Explore the complete archive:
 </tr>
 </table>
 
+<div align="center">
 
 <br>
 
-<!-- ==================== 04 PLAYER STATS ==================== -->
+<img width="100%" src="./assets/divider.svg" alt="" />
+
+</div>
+
+<br>
+
+<!-- ==================== 06 PLAYER STATS ==================== -->
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=VT323&size=30&duration=1500&pause=100&color=58A6FF&background=0D1117&center=true&vCenter=true&width=760&height=48&repeat=false&lines=%5B+04+%5D+PLAYER_STATS+%E2%96%88" alt="Player Stats" />
+<img src="https://readme-typing-svg.demolab.com?font=VT323&size=30&duration=1500&pause=100&color=58A6FF&background=0D1117&center=true&vCenter=true&width=760&height=48&repeat=false&lines=%5B+06+%5D+PLAYER_STATS+%E2%96%88" alt="Player Stats" />
 
 <br>
 
 <sub>CONTRIBUTIONS · ACTIVITY · DEVELOPMENT LOG</sub>
 
 <br><br>
-
-<!-- GitHub Statistics -->
 
 <img
 src="https://github-readme-stats.vercel.app/api?username=Ballsy-Brit&show_icons=true&include_all_commits=true&count_private=true&show=reviews,prs_merged,discussions_started&custom_title=PLAYER_STATS.EXE&hide_rank=true&bg_color=0D1117&border_color=30363D&title_color=58A6FF&text_color=E6EDF3&icon_color=3FB950&border_radius=8"
@@ -378,8 +450,6 @@ width="100%"
 
 <br><br>
 
-<!-- GitHub Streak -->
-
 <img
 src="https://streak-stats.demolab.com/?user=Ballsy-Brit&card_width=900&card_height=220&background=0D1117&border=30363D&stroke=30363D&ring=58A6FF&fire=3FB950&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E&border_radius=8"
 alt="GitHub Contribution Streak"
@@ -388,45 +458,55 @@ width="100%"
 
 <br><br>
 
-<!-- Contribution Graph -->
-
 <img
 src="https://github-readme-activity-graph.vercel.app/graph?username=Ballsy-Brit&custom_title=CONTRIBUTION_LOG.DAT&bg_color=0D1117&color=8B949E&title_color=58A6FF&line=58A6FF&point=3FB950&area=true&area_color=1F6FEB&hide_border=false&border_color=30363D&radius=8&height=300&days=45"
 alt="GitHub Contribution Graph"
 width="100%"
 />
 
-</div>
+<br><br>
 
+<!-- Snake eats your contributions (needs .github/workflows/snake.yml, runs once, creates the "output" branch) -->
+<img
+src="https://raw.githubusercontent.com/Ballsy-Brit/Ballsy-Brit/output/github-snake-dark.svg"
+alt="Snake eating the contribution graph"
+width="100%"
+/>
+
+<br><br>
+
+<img width="100%" src="./assets/divider.svg" alt="" />
+
+</div>
 
 <br>
 
-<!-- ==================== 05 CONNECT ==================== -->
+<!-- ==================== 07 CONNECT ==================== -->
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=VT323&size=30&duration=1500&pause=100&color=58A6FF&background=0D1117&center=true&vCenter=true&width=760&height=48&repeat=false&lines=%5B+05+%5D+JOIN_MY_PARTY+%E2%96%88" alt="Connect" />
+<img src="https://readme-typing-svg.demolab.com?font=VT323&size=30&duration=1500&pause=100&color=58A6FF&background=0D1117&center=true&vCenter=true&width=760&height=48&repeat=false&lines=%5B+07+%5D+JOIN_MY_PARTY+%E2%96%88" alt="Connect" />
 
 <br>
 
-<sub>FIND ME ACROSS THE NETWORK</sub>
+<sub>2-PLAYER MODE AVAILABLE · FIND ME ACROSS THE NETWORK</sub>
 
 <br><br>
 
 <a href="https://youtube.com/@ballsybrit" target="_blank">
-<img src="https://img.shields.io/badge/YOUTUBE-161B22?style=for-the-badge&logo=youtube&logoColor=58A6FF" />
+<img src="https://img.shields.io/badge/P1_YOUTUBE-161B22?style=for-the-badge&logo=youtube&logoColor=58A6FF" />
 </a>
 
 <a href="https://www.linkedin.com/in/md-tawhidul-hoque-8787b5201" target="_blank">
-<img src="https://img.shields.io/badge/LINKEDIN-161B22?style=for-the-badge&logo=linkedin&logoColor=58A6FF" />
+<img src="https://img.shields.io/badge/P2_LINKEDIN-161B22?style=for-the-badge&logo=linkedin&logoColor=58A6FF" />
 </a>
 
 <a href="https://ballsy-brit.itch.io/" target="_blank">
-<img src="https://img.shields.io/badge/ITCH.IO-161B22?style=for-the-badge&logo=itchdotio&logoColor=58A6FF" />
+<img src="https://img.shields.io/badge/P3_ITCH.IO-161B22?style=for-the-badge&logo=itchdotio&logoColor=58A6FF" />
 </a>
 
 <a href="https://discord.com/users/744272463847751743" target="_blank">
-<img src="https://img.shields.io/badge/DISCORD%3A%20BALLSYBRIT-161B22?style=for-the-badge&logo=discord&logoColor=58A6FF" />
+<img src="https://img.shields.io/badge/P4_DISCORD%3A%20BALLSYBRIT-161B22?style=for-the-badge&logo=discord&logoColor=58A6FF" />
 </a>
 
 <br><br>
@@ -437,18 +517,34 @@ width="100%"
 
 <br><br>
 
+<details>
+<summary><b>[ ? ] SECRET CODE</b></summary>
+
+<br>
+
+<pre>
+↑ ↑ ↓ ↓ ← → ← → B A  START
+
++30 LIVES UNLOCKED
+(just kidding, but I do reply to emails)
+</pre>
+
+</details>
+
+<br>
+
 <img src="https://readme-typing-svg.demolab.com?font=VT323&size=20&duration=4000&pause=1500&color=8B949E&background=0D1117&center=true&vCenter=true&width=760&height=60&lines=%22One+more+bug+fix%22+usually+means;three+additional+hours+of+suffering." alt="Developer quote" />
 
 <br><br>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=161B22&height=100&text=INSERT%20COIN%20TO%20CONTINUE&fontColor=58A6FF&fontSize=26&animation=blinking" />
+<img src="https://readme-typing-svg.demolab.com?font=VT323&size=28&duration=1200&pause=600&color=F85149&background=0D1117&center=true&vCenter=true&width=760&height=60&lines=CONTINUE%3F+9...;CONTINUE%3F+8...;CONTINUE%3F+7...;INSERT+COIN+TO+CONTINUE" alt="Continue countdown" />
 
 <br>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=58A6FF&height=3" />
+<img width="100%" src="./assets/divider.svg" alt="" />
 
 <br>
 
-<sub>AGNI_OS v1.0 // END OF TRANSMISSION</sub>
+<sub>AGNI_OS v2.0 // END OF TRANSMISSION</sub>
 
 </div>
