@@ -1,7 +1,7 @@
 <!-- =========================================================
      AGNI_OS // PLAYER PROFILE  (v2.0 - ARCADE EDITION)
      Md. Tawhidul Hoque | Game Developer
-     Needs: assets/banner.svg, assets/divider.svg, assets/skills.svg
+     Needs: assets/banner.svg, divider.svg, skills.svg, stats.svg, streak.svg, graph.svg
      ========================================================= -->
 
 <div align="center">
@@ -442,27 +442,15 @@ Explore the complete archive:
 
 <br><br>
 
-<img
-src="https://github-readme-stats.vercel.app/api?username=Ballsy-Brit&show_icons=true&include_all_commits=true&count_private=true&show=reviews,prs_merged,discussions_started&custom_title=PLAYER_STATS.EXE&hide_rank=true&bg_color=0D1117&border_color=30363D&title_color=58A6FF&text_color=E6EDF3&icon_color=3FB950&border_radius=8"
-alt="GitHub Statistics"
-width="100%"
-/>
+<img width="100%" src="./assets/stats.svg" alt="Player stats" />
 
 <br><br>
 
-<img
-src="https://streak-stats.demolab.com/?user=Ballsy-Brit&card_width=900&card_height=220&background=0D1117&border=30363D&stroke=30363D&ring=58A6FF&fire=3FB950&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E&border_radius=8"
-alt="GitHub Contribution Streak"
-width="100%"
-/>
+<img width="100%" src="./assets/streak.svg" alt="Contribution streak" />
 
 <br><br>
 
-<img
-src="https://github-readme-activity-graph.vercel.app/graph?username=Ballsy-Brit&custom_title=CONTRIBUTION_LOG.DAT&bg_color=0D1117&color=8B949E&title_color=58A6FF&line=58A6FF&point=3FB950&area=true&area_color=1F6FEB&hide_border=false&border_color=30363D&radius=8&height=300&days=45"
-alt="GitHub Contribution Graph"
-width="100%"
-/>
+<img width="100%" src="./assets/graph.svg" alt="Contribution graph" />
 
 <br><br>
 
