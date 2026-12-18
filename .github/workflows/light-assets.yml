@@ -1,0 +1,41 @@
+name: Make light assets
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/light-assets.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate light SVGs
+        run: |
+          python3 - <<'EOF'
+          import re, glob
+          MAP = {'58A6FF':'0969DA','0D1117':'FFFFFF','161B22':'F6F8FA','21262D':'EAEEF2',
+                 '30363D':'D0D7DE','3FB950':'1A7F37','F2CC60':'9A6700','F85149':'CF222E',
+                 '8B949E':'57606A','484F58':'8C959F','E6EDF3':'1F2328','C9D1D9':'24292F'}
+          pat = re.compile(r'(?i)#(' + '|'.join(MAP) + r')\b')
+          files = [f for f in glob.glob('assets/*.svg') if not f.endswith('-light.svg')]
+          print('found', files)
+          for f in files:
+              t = open(f, encoding='utf-8').read()
+              out = pat.sub(lambda m: '#' + MAP[m.group(1).upper()], t)
+              open(f[:-4] + '-light.svg', 'w', encoding='utf-8').write(out)
+              print('wrote', f[:-4] + '-light.svg')
+          EOF
+
+      - name: Commit light assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A assets
+          git diff --cached --quiet || git commit -m "Add light-theme assets"
+          git push
