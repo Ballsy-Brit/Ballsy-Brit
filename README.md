@@ -51,82 +51,39 @@
 
 </div>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
 <pre>
-┌──────────────────────────────────────────┐
-│ PLAYER : Md. Tawhidul Hoque              │
-│ CLASS  : Game Developer                  │
-│ GUILD  : Agni Game Studio                │
-│ ROLE   : Professional (Since Oct 2025)   │
-│                                          │
-│ HP  [████████████████░░░░] coffee        │
-│ MP  [██████████████████░░] creativity    │
-│ XP  [███████████░░░░░░░░░] next: Ouroboros│
-│                                          │
-│ SPECS  : Systems · AI · Level Design     │
-│          Tech Art · VFX · Audio          │
-│          Substance                       │
-│                                          │
-│ GENRE  : Horror · Action · Survival      │
-│ STATUS : Active                          │
-└──────────────────────────────────────────┘
+┌───────────────────────────────────────────────┬───────────────────────────────────────────────┐
+│ PLAYER : Md. Tawhidul Hoque                   │ C:\AGNI&gt; status                               │
+│ CLASS  : Game Developer                       │                                               │
+│ GUILD  : Agni Game Studio                     │ [ PROFESSIONAL PROFILE ]                      │
+│ ROLE   : Professional (Since Oct 2025)        │                                               │
+│                                               │ PROFESSIONAL SINCE OCT 2025                   │
+│ HP  [████████████████░░░░] coffee             │                                               │
+│ MP  [██████████████████░░] creativity         │ Game Developer                                │
+│ XP  [███████████░░░░░░░░░] next: Ouroboros    │ @ Agni Game Studio                            │
+│                                               │                                               │
+│ SPECS  : Systems · AI · Level Design          │ EMPLOYMENT : Full-time                        │
+│          Tech Art · VFX · Audio               │ AFFILIATION: Agni Game Studio                 │
+│          Substance                            │                                               │
+│                                               │                                               │
+│ GENRE  : Horror · Action · Survival           │                                               │
+│ STATUS : Active                               │                                               │
+│                                               │                                               │
+│ C:\AGNI&gt; type about.txt                       │ C:\AGNI&gt; specializations                      │
+│                                               │                                               │
+│ Game developer at Agni Game Studio,           │ [ CORE SYSTEMS ]                              │
+│ working on Project Ouroboros - a              │                                               │
+│ psychological horror game built around        │ &gt; Gameplay Systems &amp; Mechanics                │
+│ modular systems, reactive AI, and             │ &gt; Level Design &amp; World Building               │
+│ immersive environments.                       │ &gt; Enemy AI &amp; Behavior                         │
+│                                               │ &gt; Technical Art                               │
+│ My work revolves around gameplay systems,     │ &gt; Shaders &amp; Rendering                         │
+│ level design, AI, technical art, shaders,     │ &gt; VFX &amp; Particle Systems                      │
+│ VFX, particles, audio implementation,         │ &gt; Audio Design &amp; Implementation               │
+│ and procedural texturing.                     │ &gt; Substance Designer &amp; Texturing              │
+│                                               │ &gt; Performance &amp; Optimization                  │
+└───────────────────────────────────────────────┴───────────────────────────────────────────────┘
 </pre>
-
-<pre>
-C:\AGNI&gt; type about.txt
-
-Game developer at Agni Game Studio,
-working on Project Ouroboros - a
-psychological horror game built around
-modular systems, reactive AI, and
-immersive environments.
-
-My work revolves around gameplay systems,
-level design, AI, technical art, shaders,
-VFX, particles, audio implementation,
-and procedural texturing.
-</pre>
-
-</td>
-
-<td width="50%" valign="top">
-
-<pre>
-C:\AGNI&gt; status
-
-[ PROFESSIONAL PROFILE ]
-
-PROFESSIONAL SINCE OCT 2025
-
-Game Developer
-@ Agni Game Studio
-
-EMPLOYMENT : Full-time
-AFFILIATION: Agni Game Studio
-</pre>
-
-<pre>
-C:\AGNI&gt; specializations
-
-[ CORE SYSTEMS ]
-
-&gt; Gameplay Systems &amp; Mechanics
-&gt; Level Design &amp; World Building
-&gt; Enemy AI &amp; Behavior
-&gt; Technical Art
-&gt; Shaders &amp; Rendering
-&gt; VFX &amp; Particle Systems
-&gt; Audio Design &amp; Implementation
-&gt; Substance Designer &amp; Texturing
-&gt; Performance &amp; Optimization
-</pre>
-
-</td>
-</tr>
-</table>
 
 <div align="center">
 
