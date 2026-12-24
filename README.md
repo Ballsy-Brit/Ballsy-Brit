@@ -10,7 +10,11 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=24&duration=2600&pause=1500&color=58A6FF&background=0D1117&center=true&vCenter=true&width=760&height=110&lines=MD.+TAWHIDUL+HOQUE;GAME+DEVELOPER"><img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=24&duration=2600&pause=1500&color=0969DA&background=FFFFFF&center=true&vCenter=true&width=760&height=110&lines=MD.+TAWHIDUL+HOQUE;GAME+DEVELOPER" alt="Md. Tawhidul Hoque" /></picture>
 
+<details>
+<summary><b>▶ PRESS START (watch boot sequence)</b></summary>
+<br>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=VT323&size=22&duration=2200&pause=300&color=3FB950&background=0D1117&center=false&vCenter=true&width=760&height=320&repeat=false&multiline=true&lines=%3E+BOOTING+AGNI_OS+v2.0+...+OK;%3E+LOADING+SYSTEMS_ENGINEERING+...+OK;%3E+LOADING+GAMEPLAY_DESIGN+...+OK;%3E+LOADING+LEVEL_DESIGN+...+OK;%3E+LOADING+ENEMY_AI+...+OK;%3E+LOADING+TECH_ART+(SHADERS%2FVFX%2FPARTICLES)+...+OK;%3E+LOADING+AUDIO_DESIGN+...+OK;%3E+LOADING+SUBSTANCE_DESIGN+...+OK;%3E+LOADING+HORROR_ATMOSPHERE+...+OK;%3E+NEW+QUESTS+...+IN+PROGRESS+%E2%96%88"><img src="https://readme-typing-svg.demolab.com?font=VT323&size=22&duration=2200&pause=300&color=1A7F37&background=FFFFFF&center=false&vCenter=true&width=760&height=320&repeat=false&multiline=true&lines=%3E+BOOTING+AGNI_OS+v2.0+...+OK;%3E+LOADING+SYSTEMS_ENGINEERING+...+OK;%3E+LOADING+GAMEPLAY_DESIGN+...+OK;%3E+LOADING+LEVEL_DESIGN+...+OK;%3E+LOADING+ENEMY_AI+...+OK;%3E+LOADING+TECH_ART+(SHADERS%2FVFX%2FPARTICLES)+...+OK;%3E+LOADING+AUDIO_DESIGN+...+OK;%3E+LOADING+SUBSTANCE_DESIGN+...+OK;%3E+LOADING+HORROR_ATMOSPHERE+...+OK;%3E+NEW+QUESTS+...+IN+PROGRESS+%E2%96%88" alt="AGNI_OS boot sequence" /></picture>
+</details>
 
 <br>
 
@@ -43,7 +47,17 @@
 
 <br>
 
+<!-- ==================== MENU ==================== -->
+<div align="center">
+
+### 🕹️ SELECT A LEVEL
+
+<a href="#player"><b>👤 PLAYER</b></a> · <a href="#skills"><b>🌳 SKILLS</b></a> · <a href="#quests"><b>📜 QUESTS</b></a> · <a href="#showcase"><b>🎬 SHOWCASE</b></a> · <a href="#inventory"><b>🎒 INVENTORY</b></a> · <a href="#stats"><b>📊 STATS</b></a> · <a href="#party"><b>🤝 PARTY</b></a>
+
+</div>
+
 <!-- ==================== 01 PLAYER PROFILE ==================== -->
+<a name="player"></a>
 
 <div align="center">
 
@@ -53,37 +67,24 @@
 
 <pre>
 ┌───────────────────────────────────────────────┬───────────────────────────────────────────────┐
-│ PLAYER : Md. Tawhidul Hoque                   │ C:\AGNI&gt; status                               │
-│ CLASS  : Game Developer                       │                                               │
-│ GUILD  : Agni Game Studio                     │ [ PROFESSIONAL PROFILE ]                      │
-│ ROLE   : Professional (Since Oct 2025)        │                                               │
-│                                               │ PROFESSIONAL SINCE OCT 2025                   │
-│ HP  [████████████████░░░░] coffee             │                                               │
-│ MP  [██████████████████░░] creativity         │ Game Developer                                │
-│ XP  [███████████░░░░░░░░░] next: Ouroboros    │ @ Agni Game Studio                            │
+│ CHARACTER SHEET                               │ ABILITIES                                     │
 │                                               │                                               │
-│ SPECS  : Systems · AI · Level Design          │ EMPLOYMENT : Full-time                        │
-│          Tech Art · VFX · Audio               │ AFFILIATION: Agni Game Studio                 │
-│          Substance                            │                                               │
+│ NAME   Md. Tawhidul Hoque                     │ ▸ Gameplay Systems &amp; Mechanics                │
+│ CLASS  Game Developer                         │ ▸ Level Design &amp; World Building               │
+│ GUILD  Agni Game Studio                       │ ▸ Enemy AI &amp; Behavior                         │
+│ RANK   Professional (since Oct 2025)          │ ▸ Technical Art, Shaders &amp; Rendering          │
+│                                               │ ▸ VFX &amp; Particle Systems                      │
+│ HP  ████████████████░░░░  coffee              │ ▸ Audio Design &amp; Implementation               │
+│ MP  ██████████████████░░  creativity          │ ▸ Substance Designer &amp; Texturing              │
+│ XP  ███████████░░░░░░░░░  next: Ouroboros     │ ▸ Performance &amp; Optimization                  │
 │                                               │                                               │
-│ GENRE  : Horror · Action · Survival           │                                               │
-│ STATUS : Active                               │                                               │
-│                                               │                                               │
-│ C:\AGNI&gt; type about.txt                       │ C:\AGNI&gt; specializations                      │
-│                                               │                                               │
-│ Game developer at Agni Game Studio,           │ [ CORE SYSTEMS ]                              │
-│ working on Project Ouroboros - a              │                                               │
-│ psychological horror game built around        │ &gt; Gameplay Systems &amp; Mechanics                │
-│ modular systems, reactive AI, and             │ &gt; Level Design &amp; World Building               │
-│ immersive environments.                       │ &gt; Enemy AI &amp; Behavior                         │
-│                                               │ &gt; Technical Art                               │
-│ My work revolves around gameplay systems,     │ &gt; Shaders &amp; Rendering                         │
-│ level design, AI, technical art, shaders,     │ &gt; VFX &amp; Particle Systems                      │
-│ VFX, particles, audio implementation,         │ &gt; Audio Design &amp; Implementation               │
-│ and procedural texturing.                     │ &gt; Substance Designer &amp; Texturing              │
-│                                               │ &gt; Performance &amp; Optimization                  │
+│ GENRE  Horror · Action · Survival             │                                               │
 └───────────────────────────────────────────────┴───────────────────────────────────────────────┘
 </pre>
+
+> 💬 **NPC DIALOGUE**
+>
+> *“I’m a game developer at **Agni Game Studio**, building **Project Ouroboros**: a psychological horror game with modular systems, reactive AI and immersive environments.”*
 
 <div align="center">
 
@@ -99,7 +100,10 @@
 
 <br>
 
+<p align="right"><a href="#player">💾 SAVE &amp; BACK TO TOP</a></p>
+
 <!-- ==================== 02 SKILL TREE ==================== -->
+<a name="skills"></a>
 
 <div align="center">
 
@@ -121,7 +125,10 @@
 
 <br>
 
+<p align="right"><a href="#player">💾 SAVE &amp; BACK TO TOP</a></p>
+
 <!-- ==================== 03 QUEST LOG ==================== -->
+<a name="quests"></a>
 
 <div align="center">
 
@@ -130,6 +137,18 @@
 <br>
 
 <sub>ACTIVE QUESTS · COMPLETED QUESTS · ACHIEVEMENTS</sub>
+
+<br><br>
+
+### ⚔️ CURRENT BOSS FIGHT
+
+**PROJECT OUROBOROS** · psychological horror
+
+<a href="https://ballsy-brit.itch.io/ouroboros-game"><b>▶ ENTER THE ARENA</b></a>
+
+<br>
+
+<b>QUESTS CLEARED: 1 / 4</b> &nbsp; 🟩⬛⬛⬛
 
 <br><br>
 
@@ -163,7 +182,7 @@
 
 <br>
 
-<b>ACHIEVEMENTS</b>
+<b>🏆 ACHIEVEMENTS: 3 / 6 UNLOCKED</b> &nbsp; 🟨🟨🟨⬛⬛⬛
 
 <br><br>
 
@@ -185,7 +204,10 @@
 
 <br>
 
+<p align="right"><a href="#player">💾 SAVE &amp; BACK TO TOP</a></p>
+
 <!-- ==================== 04 SHOWCASE ==================== -->
+<a name="showcase"></a>
 
 <div align="center">
 
@@ -264,7 +286,7 @@
 <br>
 
 <details>
-<summary><b>[ + ] LOAD MORE LEVELS (DEVLOGS &amp; PROTOTYPES)</b></summary>
+<summary><b>🔓 BONUS STAGE: LOAD MORE LEVELS (DEVLOGS &amp; PROTOTYPES)</b></summary>
 
 <br>
 
@@ -284,7 +306,10 @@ Explore the complete archive:
 
 <br>
 
+<p align="right"><a href="#player">💾 SAVE &amp; BACK TO TOP</a></p>
+
 <!-- ==================== 05 INVENTORY ==================== -->
+<a name="inventory"></a>
 
 <div align="center">
 
@@ -387,7 +412,10 @@ Explore the complete archive:
 
 <br>
 
+<p align="right"><a href="#player">💾 SAVE &amp; BACK TO TOP</a></p>
+
 <!-- ==================== 06 PLAYER STATS ==================== -->
+<a name="stats"></a>
 
 <div align="center">
 
@@ -426,7 +454,10 @@ width="100%"
 
 <br>
 
+<p align="right"><a href="#player">💾 SAVE &amp; BACK TO TOP</a></p>
+
 <!-- ==================== 07 CONNECT ==================== -->
+<a name="party"></a>
 
 <div align="center">
 
