@@ -7,6 +7,7 @@ on:
   push:
     paths:
       - "scripts/generate_stats.py"
+      - ".github/workflows/stats.yml"
 
 permissions:
   contents: write
@@ -27,10 +28,24 @@ jobs:
           GH_TOKEN: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
         run: python scripts/generate_stats.py
 
+      - name: Make light versions
+        run: |
+          python3 - <<'PY'
+          import re
+          MAP = {'58A6FF':'0969DA','0D1117':'FFFFFF','161B22':'F6F8FA','21262D':'EAEEF2',
+                 '30363D':'D0D7DE','3FB950':'1A7F37','F2CC60':'9A6700','F85149':'CF222E',
+                 '8B949E':'57606A','484F58':'8C959F','E6EDF3':'1F2328','C9D1D9':'24292F'}
+          pat = re.compile(r'(?i)#(' + '|'.join(MAP) + r')\b')
+          for n in ('graph', 'streak', 'stats'):
+              t = open(f'assets/{n}.svg', encoding='utf-8').read()
+              out = pat.sub(lambda m: '#' + MAP[m.group(1).upper()], t)
+              open(f'assets/{n}-light.svg', 'w', encoding='utf-8').write(out)
+          PY
+
       - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/graph.svg assets/streak.svg assets/stats.svg
+          git add assets
           git diff --cached --quiet || git commit -m "chore: update stats"
           git push
